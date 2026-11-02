@@ -1,9 +1,8 @@
 import { z } from "zod";
 
-const yorkDomains = new Set(["yorku.ca", "my.yorku.ca"]);
+const yorkDomains = new Set(["my.yorku.ca"]);
 
-export const yorkEmailMessage =
-  "Use a York email ending in @yorku.ca or @my.yorku.ca.";
+export const yorkEmailMessage = "Use a York email ending in @my.yorku.ca.";
 
 export function isYorkEmail(email: string) {
   const domain = email.split("@")[1];

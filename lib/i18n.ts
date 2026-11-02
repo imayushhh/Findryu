@@ -34,7 +34,7 @@ const messages = {
     step3Body: "Photo ID shows who you are. A detail that is never listed publicly shows the item is yours.",
     forbidden: "That page is only available for your assigned role.",
     loginTitle: "Sign in",
-    loginIntro: "Use your York email, ending in @yorku.ca or @my.yorku.ca. FindrYU will email you a sign-in link.",
+    loginIntro: "Use your York email, ending in @my.yorku.ca. FindrYU will email you a sign-in link.",
   },
   fr: {
     skip: "Aller au contenu principal",
@@ -66,7 +66,7 @@ const messages = {
     step3Body: "La pièce d'identité avec photo montre qui vous êtes. Un détail jamais affiché publiquement montre que l'objet est le vôtre.",
     forbidden: "Cette page est réservée à votre rôle.",
     loginTitle: "Connexion",
-    loginIntro: "Utilisez votre courriel York, qui se termine par @yorku.ca ou @my.yorku.ca. FindrYU vous enverra un lien de connexion.",
+    loginIntro: "Utilisez votre courriel York, qui se termine par @my.yorku.ca. FindrYU vous enverra un lien de connexion.",
   },
 } as const;
 

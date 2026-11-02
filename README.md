@@ -35,7 +35,7 @@ Sign in once with your York email, then run `supabase/seed_admin.sql` in the SQL
 
 | # | Status | Notes |
 | --- | --- | --- |
-| 1 | Implemented | Sign-in accepts only `@yorku.ca` and `@my.yorku.ca`. |
+| 1 | Implemented | Sign-in accepts only `@my.yorku.ca`. `@yorku.ca` is rejected because York does not deliver outside mail to those addresses. |
 | 2 | Implemented | New accounts are users. |
 | 3 | Implemented | Admins assign staff and a desk at `/admin/users`. |
 | 4 | Implemented | Staff act on items at their own desk. Admins can act at every desk. |

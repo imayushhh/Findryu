@@ -7,8 +7,8 @@ declare
   target_email text := 'ag23@my.yorku.ca';
   updated_count integer;
 begin
-  if target_email = 'you@yorku.ca' then
-    raise exception 'Replace you@yorku.ca with the York email you signed in with';
+  if target_email = 'you@my.yorku.ca' then
+    raise exception 'Replace you@my.yorku.ca with the York email you signed in with';
   end if;
 
   update public.profiles

@@ -120,7 +120,7 @@ export function LoginForm({
           className="border-input bg-background h-11 w-full rounded-lg border px-3 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
         />
         <p id="email-hint" className="text-sm text-muted-foreground">
-          Ends with @yorku.ca or @my.yorku.ca.
+          Ends with @my.yorku.ca.
         </p>
       </div>
       {error ? (
