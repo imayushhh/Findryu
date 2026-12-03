@@ -138,6 +138,7 @@ export function FoundItemForm({
           name="description"
           required
           rows={4}
+          placeholder="e.g. Black iPhone 14 in a red case with a cracked corner"
           aria-invalid={fieldErrors.description ? true : undefined}
           aria-describedby={describedBy(fieldId("description"), fieldErrors.description)}
           className={`${controlClassName(fieldErrors.description)} h-auto py-2`}
@@ -230,6 +231,7 @@ export function FoundItemForm({
             name="hiddenDetail"
             required
             rows={3}
+            placeholder="e.g. The serial number on the bottom ends in 4K9X"
             aria-invalid={fieldErrors.hiddenDetail ? true : undefined}
             aria-describedby={describedBy(fieldId("hiddenDetail"),
               fieldErrors.hiddenDetail,

@@ -1,4 +1,4 @@
--- Demo data for FindrYU: 8 Keele items to click through during a presentation.
+-- Demo data for FindrYU: 5 Keele items to click through during a presentation.
 -- Every description starts with "DEMO:" so reset_demo.sql can find and remove them.
 --
 -- Before you run this:
@@ -6,15 +6,15 @@
 --      account staff (or admin) on the Admin, People page.
 --   2. Put its email below, then run the whole file in the Supabase SQL Editor.
 --
--- What you get: 7 items already received at three desks (Central Lost & Found,
--- Scott Library, Steacie Library), each with a hidden detail, and 1 item that is
--- reported and waiting at your own desk, so you can demo "mark as received".
--- One of the 8 is a YU-card, which shows the "send to YU Card Office" banner.
+-- What you get: 4 items already received at two desks (Central Lost & Found,
+-- Scott Library), each with a hidden detail, and 1 item that is reported and
+-- waiting at your own desk, so you can demo "mark as received".
+-- One of the 5 is a YU-card, which shows the "send to YU Card Office" banner.
 --
 -- Photos: the rows point at files that do not exist in the item-photos bucket
 -- (demo/<item id>.jpg), so the photo area stays empty. To show real photos,
 -- upload an image under that exact name in Storage, item-photos.
--- Staff only see items at their own desk. Sign in as an admin to see all three.
+-- Staff only see items at their own desk. Sign in as an admin to see all of them.
 -- Running it twice is refused. Run reset_demo.sql first.
 
 do $$
@@ -52,9 +52,6 @@ begin
       ('Phone', 'Vari Hall', 'Central Lost & Found',
         'DEMO: Black iPhone 14 in a red case with a cracked corner',
         'The lock screen is a photo of a golden retriever', 1),
-      ('Laptop or tablet', 'Steacie Science and Engineering Library', 'Steacie Science and Engineering Library circulation desk',
-        'DEMO: Silver 14-inch laptop with a Toronto Raptors sticker on the lid',
-        'The serial number on the bottom ends in 4K9X', 2),
       ('Keys', 'Ross Building', 'Central Lost & Found',
         'DEMO: Three keys on a blue York University lanyard',
         'The smallest key has a green rubber cap', 3),
@@ -66,13 +63,7 @@ begin
         'The card is in an orange plastic sleeve', 2),
       ('Bag or backpack', 'Lassonde Building', waiting_desk,
         'DEMO: Navy backpack with a laptop charger and a water bottle inside',
-        null, 0),
-      ('Water bottle', 'Tait McKenzie Centre', 'Central Lost & Found',
-        'DEMO: Green insulated water bottle with a dent near the base',
-        'A first name is written in marker under the lid', 4),
-      ('Headphones or earbuds', 'Scott Library', 'Scott Library circulation desk',
-        'DEMO: Black over-ear headphones in a grey travel case',
-        'The left ear cup has a small white star sticker', 2)
+        null, 0)
     ) as t(category, building, desk, description, hidden_detail, days_ago)
   loop
     new_id := gen_random_uuid();

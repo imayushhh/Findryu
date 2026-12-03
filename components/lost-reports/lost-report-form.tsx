@@ -131,6 +131,7 @@ export function LostReportForm({
           name="description"
           required
           rows={4}
+          placeholder="e.g. Black iPhone 14 in a red case with a cracked corner"
           defaultValue={report?.description}
           aria-invalid={fieldErrors.description ? true : undefined}
           aria-describedby={describedBy(fieldId("description"), fieldErrors.description)}
