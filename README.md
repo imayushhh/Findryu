@@ -32,7 +32,7 @@ Sign in once with your York email, then run `supabase/seed_admin.sql` in the SQL
 2. Put that account's email in the `staff_email` line at the top of the file.
 3. Run the whole file in the Supabase SQL editor. It refuses to run twice.
 
-`supabase/reset_demo.sql` removes only the `DEMO:` items and what hangs off them: claims, proofs, handovers, transfers, photo rows, and hidden details. It keeps the audit log and every real item. Run it before seeding again. The demo photo rows point at files that do not exist, so the photo area is empty until you upload an image named `demo/<item id>.jpg` to the `item-photos` bucket in Storage. Uploaded files are not removed by the reset, so delete them in Storage.
+`supabase/reset_demo.sql` removes only the demo items (any item whose description starts with `DEMO:`, plus the five live demo items FYU-000038 to FYU-000042, which have the prefix removed so they look real) and what hangs off them: claims, proofs, handovers, transfers, photo rows, and hidden details. It keeps the audit log and every real item. Run it before seeding again. The demo photo rows point at files that do not exist, so the photo area is empty until you upload an image named `demo/<item id>.jpg` to the `item-photos` bucket in Storage. Uploaded files are not removed by the reset, so delete them in Storage.
 
 ## Database tests
 
