@@ -36,7 +36,7 @@ Sign in once with your York email, then run `supabase/seed_admin.sql` in the SQL
 
 ## Database tests
 
-The rules that matter most are checked in the database itself, in five SQL files in `supabase/tests/`. To run one, open it in the Supabase SQL editor and run it. Read the last result: the first row is `SUMMARY: N passed, M failed`, followed by a `PASS` or `FAIL` line for each check. Each file rolls back everything it creates, including its test users, so no data is left behind.
+The rules that matter most are checked in the database itself, in six SQL files in `supabase/tests/`. To run one, open it in the Supabase SQL editor and run it. Read the last result: the first row is `SUMMARY: N passed, M failed`, followed by a `PASS` or `FAIL` line for each check. Each file rolls back everything it creates, including its test users, so no data is left behind.
 
 | File | Requirements | Checks |
 | --- | --- | --- |
@@ -45,8 +45,9 @@ The rules that matter most are checked in the database itself, in five SQL files
 | `03_claims.sql` | 27, 31, 32, 33 | 13 |
 | `04_handover_and_contested.sql` | 35, 36 | 11 |
 | `05_audit_log.sql` | 42 | 9 |
+| `06_privacy_cleanup.sql` | Privacy cleanup (no number) | 10 |
 
-Last run on the live project on December 3: 46 passed, 0 failed.
+Files 01 to 05 passed 46 of 46 on the live project on December 3. File 06 passed 10 of 10 on the live project on December 4.
 
 ## Demo script
 
